@@ -20,6 +20,12 @@ window-rule {
 }
 
 
+// Remmina задаёт заголовок сеанса после создания окна / Remmina names session windows after creation
+window-rule {
+    match app-id=r#"^org\.remmina\.Remmina$"# title="^Remmina$"
+    open-fullscreen true
+}
+
 // Окно настроек Noctalia v5 / Noctalia v5 settings window
 window-rule {
     match app-id="dev.noctalia.Noctalia"
